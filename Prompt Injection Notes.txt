@@ -1,0 +1,19 @@
+Prompt Injection Notes
+What is Prompt Injection?
+Prompt injection occurs when an attacker manipulates an AI system through crafted inputs that influence or override intended behavior.
+
+Risks
+Data exposure
+Unauthorized actions
+Misleading outputs
+Security policy bypass
+Defensive Strategies
+Input validation
+Output filtering
+Human approval workflows
+Least-privilege design
+Context isolation
+Research Questions
+How can prompt injections be reliably detected?
+How effective are current defenses?
+Can security monitoring tools identify prompt injection attempts?

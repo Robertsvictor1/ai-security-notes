@@ -1,0 +1,12 @@
+AI Security Observations
+Observation 1
+AI systems should be treated as potentially untrusted components within an organization's security architecture.
+
+Observation 2
+Strong identity and access management remains critical when deploying AI systems.
+
+Observation 3
+AI-generated outputs should not automatically be trusted without validation.
+
+Observation 4
+Security monitoring should include AI-related activity, prompts, and model interactions.
