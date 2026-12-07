@@ -1,0 +1,16 @@
+AI Security Resources
+Anthropic
+https://alignment.anthropic.com
+https://red.anthropic.com
+OWASP
+https://owasp.org/www-project-top-10-for-large-language-model-applications/
+NIST AI RMF
+https://www.nist.gov/itl/ai-risk-management-framework
+Microsoft AI Security
+https://learn.microsoft.com/security
+Research Topics
+Prompt Injection
+Model Alignment
+Adversarial Attacks
+AI Risk Management
+Secure AI Deployment

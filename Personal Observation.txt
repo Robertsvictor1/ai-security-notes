@@ -1,0 +1,2 @@
+Personal Observation
+My cybersecurity projects have shown me that strong security controls such as MFA, conditional access policies, and monitoring are essential for traditional IT systems. I believe similar principles will be important for AI systems as organizations continue to adopt them. Understanding how AI can both improve security operations and introduce new risks is an area I want to continue exploring.
